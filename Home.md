@@ -11,6 +11,8 @@ Hola a continuación se mostrara las retroalimentaciones realizadas de cada sema
 
 ### Semana 6 - VTR.
 
+En nuestro caso, modificamos todos los escenarios en cypress para tomar screshots, mientras que en kraken utilizamos los screenshots que se generan por defecto. Los 10 escenarios que se deben correr sobre la nueva versión, se tomaron de cypress, es decir en cypress tenemos unos nuevos escenarios que nos arrojaron los screenshots para comparar con la versión anterior.
+
 #### [Ventajas y Desventajas de ResembleJS](Ventajas_y_Desventajas_de_resemble)
 
 #### [Ventajas y Desventajas de BackstopJS](Ventajas_y_Desventajas_de_backstop)
