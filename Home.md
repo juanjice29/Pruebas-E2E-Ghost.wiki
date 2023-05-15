@@ -1,6 +1,7 @@
 # Pruebas E2E para la aplicación de ghost.
 
 Hola a continuación se mostrara las retroalimentaciones realizadas de cada semana en el uso de herramientas para la estrategia de pruebas que se ha adoptado, para la aplicación bajo pruebas de ghost.
+### Registro de incidencias.
 
 ### Semana 5 - Apis de automatización y lenguajes de especificación.
 
@@ -13,3 +14,50 @@ Hola a continuación se mostrara las retroalimentaciones realizadas de cada sema
 #### [Ventajas y Desventajas de ResembleJS](Ventajas_y_Desventajas_de_resemble)
 
 #### [Ventajas y Desventajas de BackstopJS](Ventajas_y_Desventajas_de_backstop)
+
+<h2>Funciones y escenarios</h2>
+
+<p>Las funcionalidads y escenarios escogidos fueron los siguientes, adicionalmente los escenarios marcados con el simbolo <b>V4</b> , fueron escogidos para ser ejecutados sobre la version 4 de ghost(un total de 10 escenarios para ejecutarse sobre la version 4 de ghost):</p>
+<ul>
+    <li>1.Hacer Login
+        <ul>
+            <li>Con mi usuario y contraseña de ghost quiero hacer login en la pagina. <b>V4</b> </li>
+            <li>Con mi usuario y contraseña de ghost quiero hacer login en la pagina utilizando una contraseña incorrecta. <b>V4</b> </li>
+            <li>Con mi usuario y contraseña de ghost quiero hacer login en la pagina haciendo inyeccion de codigo. <b>V4</b> </li>
+        </ul>
+    </li>
+     <li>2.Crear un Tag
+        <ul>
+            <li>Con mi usuario de ghost creo un Tag. <b>V4</b> </li>
+            <li>Con mi usuario de ghost creo un Tag sin titulo y luego lo corrijo. <b>V4</b> </li>
+            <li>Con mi usuario de ghost creo un Tag con un nombre que ya exista</li>
+         </ul>
+    </li>
+     <li>3.Enviar e-mail de invitacion al staff 
+        <ul>
+            <li>Con mi usuario de ghost quiero enviar una invitacion a un email</li>
+            <li>Con mi usuario de ghost quiero enviar una invitacion a un email con email invalido</li>
+            <li>Con mi usuario de ghost quiero enviar una invitacion a un email ya existente en las invitaciones</li>
+            <li>Con mi usuario de ghost quiero enviar una invitacion a un email con un rol dirente</li>
+         </ul>
+    </li>
+     <li>4.Crear una página
+        <ul>
+            <li>Con mi usuario de ghost quiero crear una página. <b>V4</b></li>
+            <li>Con mi usuario de ghost quiero crear una página sin descripción. <b>V4</b></li>
+            <li>Con mi usuario de ghost quiero crear una página sin título. <b>V4</b></li>
+            <li>Con mi usuario de ghost quiero crear un post y asignarla a un tag. <b>V4</b></li>
+            <li>Con mi usuario de ghost quiero crear una página y asignarla a un tag, usuario y extracto</li>
+            <li>Con mi usuario de ghost quiero crear una página y programarla para que se publique en una fecha específica</li>
+         </ul>
+    </li>
+     <li>5.Crear un Post
+        <ul>
+            <li>Con mi usuario de ghost quiero crear un post</li>
+            <li>Con mi usuario de ghost quiero crear un post sin descripción</li>
+            <li>Con mi usuario de ghost quiero crear un post sin título</li>
+            <li>Con mi usuario de ghost quiero crear un post y asignarlo a un tag</li>
+         </ul>
+    </li>
+</ul>
+
