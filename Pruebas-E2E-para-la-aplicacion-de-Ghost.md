@@ -1,0 +1,1 @@
+Hola a continuación se mostrara las retroalimentaciones realizadas de cada semana en el uso de herramientas para la estrategia de pruebas que se ha adoptado, para la aplicación bajo pruebas de ghost.
