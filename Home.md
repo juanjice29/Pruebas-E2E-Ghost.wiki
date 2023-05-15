@@ -19,6 +19,8 @@ En nuestro caso, modificamos todos los escenarios en cypress para tomar screensh
 
 #### [Ventajas y Desventajas de BackstopJS](Ventajas_y_Desventajas_de_backstop)
 
+Link del video 👍 
+
 <h2>Funciones y escenarios</h2>
 
 <p>Las funcionalidads y escenarios escogidos fueron los siguientes, adicionalmente los escenarios marcados con el simbolo <b>V4</b> , fueron escogidos para ser ejecutados sobre la version 4 de ghost(un total de 10 escenarios para ejecutarse sobre la version 4 de ghost):</p>
