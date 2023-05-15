@@ -3,7 +3,7 @@
 Hola a continuación se mostrara las retroalimentaciones realizadas de cada semana en el uso de herramientas para la estrategia de pruebas que se ha adoptado, para la aplicación bajo pruebas de ghost.
 ### Registro de incidencias.
 
-Se considero un umbral para determinar que la diferencia visual es demasiado significativa para considerarse un error, este umbral es del 7%, en el rawMisMatchPercentage.
+Se considero un umbral para determinar que la diferencia visual es demasiado significativa para considerarse un error, este umbral es del 7%, en el rawMisMatchPercentage.Las incidencias están en la sección de ISSUES del proyecto de github.
 
 ### Semana 5 - Apis de automatización y lenguajes de especificación.
 
