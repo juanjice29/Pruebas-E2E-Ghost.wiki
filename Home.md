@@ -15,6 +15,8 @@ Se considero un umbral para determinar que la diferencia visual es demasiado sig
 
 En nuestro caso, modificamos todos los escenarios en cypress para tomar screenshots, mientras que en kraken utilizamos los screenshots que se generan por defecto. Los 10 escenarios que se deben correr sobre la nueva versión, se tomaron de cypress, es decir en cypress tenemos unos nuevos escenarios que nos arrojaron los screenshots para comparar con la versión anterior.
 
+Las ultimos resultados obtenidos se encuentran en la carpeta <b> Cypress/cypress/results/Resemble_2023-05-15T02.36.09.470Z</b> 
+
 #### [Ventajas y Desventajas de ResembleJS](Ventajas_y_Desventajas_de_resemble)
 
 #### [Ventajas y Desventajas de BackstopJS](Ventajas_y_Desventajas_de_backstop)
