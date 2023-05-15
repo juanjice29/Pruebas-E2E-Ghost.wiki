@@ -55,7 +55,7 @@ Link del video 👍
             <li>Con mi usuario de ghost quiero crear una página sin descripción. <b>V4</b></li>
             <li>Con mi usuario de ghost quiero crear una página sin título. <b>V4</b></li>
             <li>Con mi usuario de ghost quiero crear un post y asignarla a un tag. <b>V4</b></li>
-            <li>Con mi usuario de ghost quiero crear una página y asignarla a un tag, usuario y extracto</li>
+            <li>Con mi usuario de ghost quiero crear una página y asignarla a un tag, usuario y extracto. <b>V4</b></li>
             <li>Con mi usuario de ghost quiero crear una página y programarla para que se publique en una fecha específica</li>
          </ul>
     </li>
