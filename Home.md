@@ -21,7 +21,7 @@ Las ultimos resultados obtenidos se encuentran en la carpeta <b> Cypress/cypress
 
 #### [Ventajas y Desventajas de BackstopJS](Ventajas_y_Desventajas_de_backstop)
 
-Link del video 👍 
+Link del video 👍 : https://www.youtube.com/watch?v=q8AyDg3xtcw
 
 <h2>Funciones y escenarios</h2>
 
