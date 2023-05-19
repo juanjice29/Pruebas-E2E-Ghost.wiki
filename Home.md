@@ -25,7 +25,7 @@ Link del video 👍 : https://www.youtube.com/watch?v=q8AyDg3xtcw
 
 ### Semana 7 - Generación de Datos aleatorios
 
-#### [Planeación de 120 escenarios] Planeacion_de_120_escenarios
+#### [Planeación de 120 escenarios](Planeacion_de_120_escenarios)
 
 <h2>Funciones y escenarios</h2>
 
