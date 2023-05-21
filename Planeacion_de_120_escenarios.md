@@ -3,7 +3,7 @@
                 <tr>
                     <th>Funcion</th>
                     <th>A priori</th>   
-                    <th>Psudo Aleatorio</th>      
+                    <th>Psudo Aleatorio (Dinamica)</th>      
                     <th>Aleatorio</th>          
                 </tr>                
             </thead>
