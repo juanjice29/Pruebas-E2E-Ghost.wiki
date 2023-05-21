@@ -49,7 +49,12 @@
 <td></td>
 </tr>
 <tr>
-<td></td>
+<td><b>3.Enviar e-mail de invitación al staff</b></td>
+<td><ul>
+                            <li>(F3-AP-E1) Enviar email con caracteres extraños.</li>
+                            <li>(F4-AP-E2) Enviar email con parrafo muy grande.</li>
+                            
+                        </ul></td>
 <td></td>
 <td></td>
 </tr>
