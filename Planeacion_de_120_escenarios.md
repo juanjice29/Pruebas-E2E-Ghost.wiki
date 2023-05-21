@@ -45,6 +45,13 @@
                              <li>(F2-AP-E11) Crear un Tag con un color invalido</li>
                         </ul>
                     </td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>
