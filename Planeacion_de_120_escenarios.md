@@ -34,12 +34,12 @@
                         <ul>
                             <li>(F2-AP-E1) Crear un Tag sin ningún dato.</li>
                             <li>(F2-AP-E2) Crear Tag con un nombre de un carácter.</li>
-                            <li>(F2-AP-E3) Crear Tag con un nombre de caracteres extraños.</li>
-                            <li>(F2-AP-E4) Crear Tag con un slug de caracteres extraños.</li>
+                            <li>(F2-AP-E3) Crear Tag con un nombre de caracteres especiales.</li>
+                            <li>(F2-AP-E4) Crear Tag con un slug de caracteres especiales.</li>
                             <li>(F2-AP-E5) Crear un Tag con una descripción muy grande.</li>
                             <li>(F2-AP-E6) Crear un Tag con un nombre muy grande.</li>
                             <li>(F2-AP-E7) Crear un Tag con un slug muy grande.</li>
-                            <li>(F2-AP-E8) Crear un tag con una descripción que contenga muchos caracteres extraños.</li>
+                            <li>(F2-AP-E8) Crear un tag con una descripción que contenga muchos caracteres especiales.</li>
                             <li>(F2-AP-E9) Crear un Tag un link en el campo slug.</li>
                             <li>(F2-AP-E10) Crear un Tag con un link en el campo nombre.</li>
                              <li>(F2-AP-E11) Crear un Tag con un color invalido</li>
@@ -51,9 +51,8 @@
 <tr>
 <td><b>3.Enviar e-mail de invitación al staff</b></td>
 <td><ul>
-                            <li>(F3-AP-E1) Enviar email con caracteres extraños.</li>
-                            <li>(F4-AP-E2) Enviar email con parrafo muy grande.</li>
-                            
+                            <li>(F3-AP-E1) Enviar email con caracteres especiales.</li>
+                            <li>(F4-AP-E2) Enviar email con una cadena muy grande.</li>
                         </ul></td>
 <td></td>
 <td></td>
