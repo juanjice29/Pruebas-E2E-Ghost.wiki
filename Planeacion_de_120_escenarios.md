@@ -1,5 +1,4 @@
 <table>
-        <table>
             <thead>
                 <tr>
                     <th>Funcionalidad / Estrategia</th>
@@ -61,4 +60,3 @@
             </tbody>
 
           </table>
-    </table>
