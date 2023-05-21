@@ -21,11 +21,7 @@
                             <li>(F1-AP-E7) Hacer login con contraseña muy grande</li>
                         </ul>
                     </td>
-<td><ul>
-                            <li>(F1-A-E1) Hacer Login contraseña aleatoria incorrecta</li>
-                            <li>(F1-A-E2) Hacer login con contraseña muy grande</li>
-                            <li>(F1-A-E3) Hacer login con caracteres especiales en contraseña</li>                            
-                        </ul> </td>
+<td></td>
 <td><ul>
                             <li>(F1-A-E1) Hacer Login contraseña aleatoria incorrecta</li>
                             <li>(F1-A-E2) Hacer login con contraseña muy grande</li>
