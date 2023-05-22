@@ -90,8 +90,16 @@
                             <li>(F3-AP-E1) Enviar email con caracteres especiales.</li>
                             <li>(F4-AP-E2) Enviar email con una cadena muy grande.</li>
                         </ul></td>
-<td></td>
-<td></td>
+<td>
+<ul>
+                            <li>(F3-D-E1) Enviar email con caracteres especiales.</li>
+                            <li>(F4-D-E2) Enviar email con una cadena muy grande.</li>
+                        </ul></td>
+<td>
+<ul>
+                            <li>(F3-A-E1) Enviar email con caracteres especiales.</li>
+                            <li>(F4-A-E2) Enviar email con una cadena muy grande.</li>
+                        </ul></td>
 </tr>
 <tr>
 <td><b>4.Crear una página</b></td>
