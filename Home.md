@@ -27,6 +27,7 @@ Link del video 👍 : https://www.youtube.com/watch?v=q8AyDg3xtcw
 En el Readme de cypress en la ultima seccion hay mas informacion sobre como ejecutar estos escenarios.
 #### [Planeación de 120 escenarios](Planeacion_de_120_escenarios)
 #### [Estrategias utilizadas](Estrategias_Utilizadas)
+Se encontraron 10 incidencias, los cuales se encuentran registradas en la seccion de ISSUES, enumeradas de la 001 a la 010. En particular 
 <h2>Funciones y escenarios</h2>
 
 <p>Las funcionalidads y escenarios escogidos fueron los siguientes, adicionalmente los escenarios marcados con el simbolo <b>V4</b> , fueron escogidos para ser ejecutados sobre la version 4 de ghost(un total de 10 escenarios para ejecutarse sobre la version 4 de ghost):</p>
