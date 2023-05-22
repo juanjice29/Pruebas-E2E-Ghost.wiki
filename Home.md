@@ -24,10 +24,16 @@ Las últimos resultados obtenidos se encuentran en la carpeta <b> Cypress/cypres
 Link del video 👍 : https://www.youtube.com/watch?v=q8AyDg3xtcw
 
 ### Semana 7 - Generación de Datos aleatorios
-En el Readme de cypress en la ultima seccion hay mas informacion sobre como ejecutar estos escenarios.
+
 #### [Planeación de 120 escenarios](Planeacion_de_120_escenarios)
 #### [Estrategias utilizadas](Estrategias_Utilizadas)
-Se encontraron 10 incidencias, los cuales se encuentran registradas en la seccion de ISSUES, enumeradas de la 001 a la 010. En particular 
+
+* En el Readme de cypress en la ultima seccion hay mas informacion sobre como ejecutar estos escenarios.
+* Se encontraron **10 incidencias**, los cuales se encuentran registradas en la sección de ISSUES, enumeradas de la 001 a la 010.
+* Como conclusión, al utilizar un pool de datos completamente aleatorio, se simplifica el uso de la herramienta, pero surge un problema: los resultados no son deterministas. Esto significa que una prueba puede ser exitosa en una ejecución, pero en la siguiente ejecución podría no funcionar debido a detalles específicos del sistema o casos muy particulares que generan errores. En contraste, al utilizar un pool de datos a priori o dinámico, es más fácil replicar escenarios que fallaron.
+
+* Por ejemplo, en este ejercicio, nos encontramos con un caso en el que a veces la prueba funcionaba cuando creamos un tag con un slug generado por Faker. Sin embargo, si Faker generaba una palabra con espacios o alguna letra en mayúscula, la prueba fallaba. En este caso, al utilizar un pool de datos a priori o dinámico, podríamos haber creado casos específicos para manejar estas situaciones y asegurarnos de que la prueba sea más robusta.
+
 <h2>Funciones y escenarios</h2>
 
 <p>Las funcionalidads y escenarios escogidos fueron los siguientes, adicionalmente los escenarios marcados con el simbolo <b>V4</b> , fueron escogidos para ser ejecutados sobre la version 4 de ghost(un total de 10 escenarios para ejecutarse sobre la version 4 de ghost):</p>
