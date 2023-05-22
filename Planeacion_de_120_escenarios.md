@@ -137,3 +137,15 @@
 </tr>
 </tbody>
 </table>
+
+<h2>Escenario aleatorio</h2>
+<p>Para los escenarios aleatorios, durante la ejecución de la prueba, se generan datos utilizando la librería faker.</p>
+
+<h2>Escenario pseudo-aleatorio</h2>
+<p>Para los escenarios pseudo-aleaotorios, se generaron datos utilizando Mockaroo. Tipos de datos de caracteres especiales, palabras, letras, párrafos 
+y se cargaban antes de ejecutar la prueba.</p>
+
+<h2>Escenario A priori</h2>
+<p>Para los escenarios A priori, se generaron datos aleatorios dentro de un JSON, con todos los campos necesarios para cada prueba y se cargaron previamente antes de la prueba, iterando estos datos por medio de un for para que se cumplieran todos los escenarios</p>
+
+####
