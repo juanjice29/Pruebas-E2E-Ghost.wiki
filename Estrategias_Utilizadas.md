@@ -26,5 +26,15 @@ El archivo `a_priori_data.json` contiene el set de datos a priori y `data_mockar
 ![image](https://github.com/juanjice29/Pruebas-E2E-Ghost/assets/123905839/125eca2b-cd31-4f6f-a4c2-7bb7b0093256)
 
 Mientras que nuestro set de datos dinámico (pseudo aleatorio), tiene 1000 registros donde cada registro es un objeto que contiene una combinación de los datos que superan fronteras o casos especiales e incluso también datos que pertenecen al conjunto **happy path**. Nosotros utilizamos el siguiente conjunto de datos:
+
 ![image](https://github.com/juanjice29/Pruebas-E2E-Ghost/assets/123905839/85cb9e6b-0815-4429-9920-80f603f1cccc)
+
+Luego al momento de necesitar un dato lo que hacemos es con ayuda de un numero aleatorio, llamar a un ejemplo de el pool de datos dinámico, de la siguiente forma:
+
+![image](https://github.com/juanjice29/Pruebas-E2E-Ghost/assets/123905839/d250f06d-a38a-4337-af03-6c0e0272a3ca)
+
+Finalmente para la estrategia de datos totalmente aleatoria se construyeron los mismos casos de prueba(escenarios) pero con la librería faker, y utilizando las funciones definidas en commons.js se pasaban por parámetros los datos generados: 
+
+![image](https://github.com/juanjice29/Pruebas-E2E-Ghost/assets/123905839/0360eeb0-a8b7-457d-b065-f4e3c28760f4)
+
 
