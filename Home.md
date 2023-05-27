@@ -80,3 +80,5 @@ Link del video 👍 : https://www.youtube.com/watch?v=q8AyDg3xtcw
     </li>
 </ul>
 
+### Semana 8 - Versión final estrategia de pruebas
+
