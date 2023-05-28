@@ -1,6 +1,6 @@
 # Pruebas E2E para la aplicación de ghost.
 
-Hola a continuación se mostrara las retroalimentaciones realizadas de cada semana en el uso de herramientas para la estrategia de pruebas que se ha adoptado, para la aplicación bajo pruebas de ghost.
+Hola a continuación se mostrara el resultado general de la semana 1 en el uso de herramientas para la estrategia de pruebas que se ha adoptado, para la aplicación bajo pruebas de ghost.
 ### Registro de incidencias.
 
 Se considero un umbral para determinar que la diferencia visual es demasiado significativa para considerarse un error, este umbral es del 6%, en el rawMisMatchPercentage.Las incidencias están en la sección de ISSUES del proyecto de github.
