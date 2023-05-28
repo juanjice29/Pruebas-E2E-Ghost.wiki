@@ -81,4 +81,68 @@ Link del video 👍 : https://www.youtube.com/watch?v=q8AyDg3xtcw
 </ul>
 
 ### Semana 8 - Versión final estrategia de pruebas
+Las pruebas exploratorias se pueden observar en el siguiente excel:
+[Visualizar el excel de pruebas exploratorias](https://docs.google.com/spreadsheets/d/1TDQ6rUI5Z5zDQlpxrbDdT5P7dxPezxSzRcBSsZ8JPTA/edit#gid=1808758945)
 
+Lista de funcionalidades analizadas en pruebas exploratorias:
+<ul>
+<li>
+Generar e-mail para staff
+</li>
+<li>
+Generar e-mail para staff sin ingresarlo
+</li>
+<li>
+Crear vista
+</li>
+<li>
+Crear vista vacía
+</li>
+<li>
+Cambiar encabezado y pie de página
+</li>
+<li>
+Cambiar encabezado y pie de página e irse sin guardar
+</li>
+<li>
+Visualizar sitio web sin iniciar sesión
+</li>
+<li>
+Visualizar sitio web registrándome e iniciando sesión
+</li>
+<li>
+Crear y administrar usuario del staff
+</li>
+<li>
+Crear un usuario del staff vacío
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+</ul>
+
+
+
+
+
+
+
+
+Crear un post con titulo y texto
+Crear un post con titulo, texto vacio y solo previsualizarlo
+Relacionar un post en la barra de navegacion
+Relacionar un elemento no existente en la barra de navegacion
+Perfil de usuario ghost
+Perfil de usuario ghost incluir red social de facebook
+Crear un tag
+Crear un tag sin titulo
+Olvide mi contraseña
+Añadir html a un post
+Añadir html a un post con estilos
+</td>
+</th>
