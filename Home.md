@@ -5,13 +5,13 @@ Hola a continuación se mostrara las retroalimentaciones realizadas de cada sema
 
 Se considero un umbral para determinar que la diferencia visual es demasiado significativa para considerarse un error, este umbral es del 6%, en el rawMisMatchPercentage.Las incidencias están en la sección de ISSUES del proyecto de github.
 
-### Semana 5 - Apis de automatización y lenguajes de especificación.
+### Apis de automatización y lenguajes de especificación.
 
 #### [Ventajas y Desventajas de Kraken](Ventajas_y_Desventajas_de_Kraken)
 
 #### [Ventajas y Desventajas de Cypress](Ventajas_y_Desventajas_de_Cypress)
 
-### Semana 6 - VTR.
+### VTR.
 
 En nuestro caso, modificamos todos los escenarios en cypress para tomar screenshots, mientras que en kraken utilizamos los screenshots que se generan por defecto. Los 10 escenarios que se deben correr sobre la nueva versión, se tomaron de cypress, es decir en cypress tenemos unos nuevos escenarios que nos arrojaron los screenshots para comparar con la versión anterior.
 
@@ -23,7 +23,7 @@ Las últimos resultados obtenidos se encuentran en la carpeta <b> Cypress/cypres
 
 Link del video 👍 : https://www.youtube.com/watch?v=q8AyDg3xtcw
 
-### Semana 7 - Generación de Datos aleatorios
+### Generación de Datos aleatorios
 
 #### [Planeación de 120 escenarios](Planeacion_de_120_escenarios)
 #### [Estrategias utilizadas](Estrategias_Utilizadas)
@@ -80,7 +80,7 @@ Link del video 👍 : https://www.youtube.com/watch?v=q8AyDg3xtcw
     </li>
 </ul>
 
-### Semana 8 - Versión final estrategia de pruebas
+### Versión final estrategia de pruebas
 Las pruebas exploratorias se pueden observar en el siguiente excel:
 [Visualizar el excel de pruebas exploratorias](https://docs.google.com/spreadsheets/d/1TDQ6rUI5Z5zDQlpxrbDdT5P7dxPezxSzRcBSsZ8JPTA/edit#gid=1808758945)
 
