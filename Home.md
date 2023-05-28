@@ -5,6 +5,9 @@ Hola a continuación se mostrara el resultado general de la semana 1 en el uso d
 
 Se considero un umbral para determinar que la diferencia visual es demasiado significativa para considerarse un error, este umbral es del 6%, en el rawMisMatchPercentage.Las incidencias están en la sección de ISSUES del proyecto de github.
 
+# Documento de la estrategia final.
+[Documento estrategia final](https://docs.google.com/document/d/1SnngHkIRucRgDwPfzqZnRrVSBuJS-xC4ViSZFKC00B4/edit?usp=sharing)
+
 ### Apis de automatización y lenguajes de especificación.
 
 #### [Ventajas y Desventajas de Kraken](Ventajas_y_Desventajas_de_Kraken)
