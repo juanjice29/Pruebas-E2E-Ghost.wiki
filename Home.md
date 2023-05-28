@@ -117,32 +117,36 @@ Crear y administrar usuario del staff
 Crear un usuario del staff vacío
 </li>
 <li>
+Crear un post con titulo y texto
 </li>
 <li>
+Crear un post con titulo, texto vacio y solo previsualizarlo
 </li>
 <li>
+Relacionar un post en la barra de navegacion
 </li>
 <li>
+Relacionar un elemento no existente en la barra de navegacion
+</li>
+<li>
+Perfil de usuario ghost
+</li>
+<li>
+Perfil de usuario ghost incluir red social de facebook
+</li>
+<li>
+Crear un tag
+</li>
+<li>
+Crear un tag sin titulo
+</li>
+<li>
+Olvide mi contraseña
+</li>
+<li>
+Añadir html a un post
+</li>
+<li>
+Añadir html a un post con estilos
 </li>
 </ul>
-
-
-
-
-
-
-
-
-Crear un post con titulo y texto
-Crear un post con titulo, texto vacio y solo previsualizarlo
-Relacionar un post en la barra de navegacion
-Relacionar un elemento no existente en la barra de navegacion
-Perfil de usuario ghost
-Perfil de usuario ghost incluir red social de facebook
-Crear un tag
-Crear un tag sin titulo
-Olvide mi contraseña
-Añadir html a un post
-Añadir html a un post con estilos
-</td>
-</th>
